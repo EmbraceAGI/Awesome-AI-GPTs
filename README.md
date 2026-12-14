@@ -217,6 +217,7 @@ API 可用于方便的使 GPTs 实现 Actions
 |[Public-APIs](https://github.com/n0shake/Public-APIs) |![GitHub Repo stars](https://badgen.net/github/stars/n0shake/Public-APIs)|📚 A public list of APIs from round the web.| APIs 合集|
 |[public-api-lists](https://github.com/public-api-lists/public-api-lists) |![GitHub Repo stars](https://badgen.net/github/stars/public-api-lists/public-api-lists)|A collective list of free APIs for use in software and web development 🚀|软件和web开发免费 APIs 合集|
 |[GitHub APIs](https://rapidapi.com/search/github) |-|https://rapidapi.com/search/github|软件和web开发免费 APIs 合集|
+|[healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) |![GitHub Repo stars](https://badgen.net/github/stars/healthvietnam/healthvietnam.com)|Evidence-based multilingual health reference API, 5 `SKILL.md` skills & zero-auth Remote MCP (`https://healthvietnam.com/mcp`)|免费免鉴权医疗知识库 OpenAPI 3.1 + Remote MCP + 临床计算器（支持中文）|
 
 
 #### API 网站
