@@ -125,6 +125,7 @@
 | [Awesome-GPTs](https://github.com/ai-boost/Awesome-GPTs) | ![GitHub Repo stars](https://badgen.net/github/stars/ai-boost/Awesome-GPTs) | Curated list of awesome GPTs 👍. | GPTs 合集 |
 | [awesome-gpts](https://github.com/taranjeet/awesome-gpts) | ![GitHub Repo stars](https://badgen.net/github/stars/taranjeet/awesome-gpts) | Collection of all the GPTs created by the community. | GPTs 合集 |
 | [BestGPTs](https://github.com/AgentOps-AI/BestGPTs) | ![GitHub Repo stars](https://badgen.net/github/stars/AgentOps-AI/BestGPTs) | Top ranked OpenAI GPTs. | 最佳 GPTs 合集 |
+| [ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) | ![GitHub Repo stars](https://badgen.net/github/stars/suzhe-ai/ai-pricing-mcp) | Open-source MIT MCP server for 17-model LLM API cost math (>272K cliff / cache breakeven) and AI/CLI error diagnostics. | 零鉴权 MIT 开源 MCP 服务（支持 ChatGPT/Codex/Claude 成本与错误码诊断） |
 
 
 ## GPTs 解读文章
