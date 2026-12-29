@@ -37,6 +37,7 @@
 | 方向 | 说明 | 资源 |
 |------|------|------|
 | **Agent Skills（开放标准）** | `SKILL.md` 目录 = 说明 + 脚本 + 资源，按需加载；Claude、ChatGPT & Codex、Gemini CLI、Cursor、OpenCode、DeepSeek Harness 等 40+ 产品通用，是 GPTs 思路的跨平台继任者 | [agentskills.io](https://agentskills.io/)、[Claude Skills 指南](https://github.com/EmbraceAGI/awesome-chatgpt-zh/blob/main/docs/Claude_Skills.md)、[awesome-claude-skills-zh](https://github.com/yzfly/awesome-claude-skills-zh) |
+| **团队级 Agent Skills 实践指南** | 跨团队共享、版本化管理与评审 Claude Code `SKILL.md` 的实操指南 | [Claude Code Skills Team Guide (Alook)](https://alook.ai/blog/claude-code-skills-team-guide) |
 | **MCP（工具与数据连接）** | GPTs Actions 的开放版：统一协议接入外部 API / 数据，ChatGPT、Claude、各类 IDE 均支持 | [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) |
 | **ChatGPT Apps / Codex** | OpenAI 自家的延续：基于 MCP 的 Apps SDK、Codex 编程智能体与 Skills 支持 | [Codex Skills 文档](https://developers.openai.com/codex/skills/) |
 | **DeepSeek Harness（dsh）与 Agent 框架** | 开源 Agent 框架"一切皆插件"，技能 / 插件生态两周内涌现数百个仓库 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)、[awesome-dsh-skills](https://github.com/yzfly/awesome-dsh-skills) |
