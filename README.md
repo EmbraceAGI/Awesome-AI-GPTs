@@ -41,6 +41,7 @@
 | **ChatGPT Apps / Codex** | OpenAI 自家的延续：基于 MCP 的 Apps SDK、Codex 编程智能体与 Skills 支持 | [Codex Skills 文档](https://developers.openai.com/codex/skills/) |
 | **DeepSeek Harness（dsh）与 Agent 框架** | 开源 Agent 框架"一切皆插件"，技能 / 插件生态两周内涌现数百个仓库 | [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)、[awesome-dsh-skills](https://github.com/yzfly/awesome-dsh-skills) |
 | **结构化提示词** | GPTs 的核心仍是好的提示词，LangGPT 模板在各家模型上通用 | [LangGPT](https://github.com/langgptai/LangGPT) |
+| **跨境电商与 B2B 供应链 MCP** | 通过 Remote MCP 将 ChatGPT/Claude 接入多渠道库存、B2B 批发目录与自动履约系统，支持 18 种语言 | [WareRushAI](https://warerushai.com/zh/solutions/b2b-wholesale-marketplace) |
 
 ## Hot GPTs 
 
